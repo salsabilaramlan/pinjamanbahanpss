@@ -1,0 +1,5 @@
+{
+  "name": "PSS Digital Record System",
+  "description": "A digital loan management system for school resource centers (PSS) integrated with Google Sheets.",
+  "requestFramePermissions": []
+}
